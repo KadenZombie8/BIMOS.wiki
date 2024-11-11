@@ -61,17 +61,29 @@
 
 ![14](https://github.com/user-attachments/assets/f060e659-841e-4245-beff-d29f8cafe85d)
 
-15. Find your render pipeline assets
+15. Select `Tags and Layers`
 
-![15](https://github.com/user-attachments/assets/7ce1e313-d0a8-46ab-8a5b-30762c5e7611)
+![15](https://github.com/user-attachments/assets/d4ca205b-4a3c-4cf8-880a-04523bbf5679)
 
-16. Enable the `Decal` render feature in both `PC_Renderer` and `Mobile_Renderer`
-    - You might want to remove the `Screen Space Ambient Occlusion` render feature from `PC_Renderer`
+16. Add `BIMOSRig` and `BIMOSMenu` under `Layers`
+    - The layer number does not matter
+    - The layers must not already be in use by any game objects
 
-![16](https://github.com/user-attachments/assets/3d662537-0452-4edb-9352-c4adc127ccb1)
-![17](https://github.com/user-attachments/assets/c759858e-2713-4979-9bff-c746f77d6225)
+![16](https://github.com/user-attachments/assets/54729c3b-39a7-401e-bd02-2a898d4bd60a)
 
+17. Select `Assets/Settings` under `Project`
 
-# Adding sample assets
+![17](https://github.com/user-attachments/assets/7ce1e313-d0a8-46ab-8a5b-30762c5e7611)
 
-- Follow this chapter if you want to have the pistol or grappling hook from the demo.
+18. Enable the `Decal` render feature in both `PC_Renderer` and `Mobile_Renderer`
+    - You may want to remove the `Screen Space Ambient Occlusion` render feature from `PC_Renderer` for better performance
+
+![18](https://github.com/user-attachments/assets/3d662537-0452-4edb-9352-c4adc127ccb1)
+![19](https://github.com/user-attachments/assets/c759858e-2713-4979-9bff-c746f77d6225)
+
+# Importing sample assets
+
+- In `Package Manager`, select `Samples` and `Import` the `Demo Assets` sample
+  - The assets used in the demo will now be available in `Assets/Samples/BIMOS/1.x.x/Demo Assets`
+
+![20](https://github.com/user-attachments/assets/2779b304-380d-4b29-8481-024a1a87cf09)
