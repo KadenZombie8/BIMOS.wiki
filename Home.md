@@ -9,3 +9,4 @@ Mechanics
 Open
 Source
 # Get Started
+[Installation Instructions](https://github.com/KadenZombie8/BIMOS/wiki/1)-Installation)
