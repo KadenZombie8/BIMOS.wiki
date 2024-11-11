@@ -1,5 +1,5 @@
 - Now that you have BIMOS installed, it's time to make your first scene!
-# Creating a BIMOS scene
+# Creating a new BIMOS scene
 1. Select `File` → `New Scene`
 
 ![21](https://github.com/user-attachments/assets/20222fd6-7153-4e3a-a969-3d849a78662c)
