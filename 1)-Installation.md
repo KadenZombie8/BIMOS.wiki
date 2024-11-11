@@ -39,3 +39,39 @@
 9. Select `Project Validation` under `XR Plug-in Management`
 
 ![9](https://github.com/user-attachments/assets/fbba9d3a-ed6c-4340-ac55-bf55437762a0)
+
+10. Select `Fix All` under `Validation Rules`
+
+![10](https://github.com/user-attachments/assets/963a61c7-49e7-4d3a-aa77-3d22e94a4ccd)
+
+11. Select `OpenXR` under `XR Plug-in Management`
+
+![11](https://github.com/user-attachments/assets/960f908c-379d-4c98-8d1a-32534ad1c846)
+
+12. Select `Oculus Touch Controller Profile` under `Enabled Interaction Profiles` for PC
+    - There's no need to add other profiles as OpenXR will remap user input to other controllers
+
+![12](https://github.com/user-attachments/assets/447f1639-3e2a-490e-8b4c-93219e981ea4)
+
+13. Select `Oculus Touch Controller Profile` under `Enabled Interaction Profiles` for Android
+
+![13](https://github.com/user-attachments/assets/0371c38f-ea60-4b43-84a3-2cf32c9a95a5)
+
+14. Select `Meta Quest Support` under `OpenXR Feature Groups` for Android
+
+![14](https://github.com/user-attachments/assets/f060e659-841e-4245-beff-d29f8cafe85d)
+
+15. Find your render pipeline assets
+
+![15](https://github.com/user-attachments/assets/7ce1e313-d0a8-46ab-8a5b-30762c5e7611)
+
+16. Enable the `Decal` render feature in both `PC_Renderer` and `Mobile_Renderer`
+    - You might want to remove the `Screen Space Ambient Occlusion` render feature from `PC_Renderer`
+
+![16](https://github.com/user-attachments/assets/3d662537-0452-4edb-9352-c4adc127ccb1)
+![17](https://github.com/user-attachments/assets/c759858e-2713-4979-9bff-c746f77d6225)
+
+
+# Adding sample assets
+
+- Follow this chapter if you want to have the pistol or grappling hook from the demo.
