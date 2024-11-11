@@ -61,7 +61,7 @@
 
 ![14](https://github.com/user-attachments/assets/f060e659-841e-4245-beff-d29f8cafe85d)
 
-# Setting up BIMOS
+# Configuring project settings
 
 15. Select `Tags and Layers`
 
