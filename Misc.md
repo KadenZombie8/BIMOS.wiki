@@ -2,13 +2,14 @@ BIMOS contains other (unfinished) scripts from development that may be useful fo
 
 # TouchDetector
 - `TouchDetector` can be added to a `GameObject` with a `Collider` to detect when other `Collider`s of certain layers enter and exit it.
-  - `Events` added to `EnterEvent ()` will trigger when other colliders enter a collision with the collider.
-  - `Events` added to `ExitEvent ()` will trigger when other colliders exit a collision with the collider.
-  - The `Destroy On Touch` Boolean will destroy the `GameObject` with the script when another `Collider` enters a collision with it.
+  - `Event`s added to `EnterEvent ()` will trigger when other colliders enter a collision with the collider.
+  - `Event`s added to `ExitEvent ()` will trigger when other colliders exit a collision with the collider.
+- The `Destroy On Touch` Boolean will destroy the `GameObject` with the script when another `Collider` enters a collision with it.
+- The `Event`s will only be called if the other `Collider` uses a layer found in the `Layer Mask`.
 
 # DistanceTrigger
 - Used to detect when a transforms enters/exits a particular distance from another transform.
-- It is used in the `Pistol` asset to determine where the slide is in relation to the rest of the gun.
+  - Used in the `Pistol` asset to determine where the slide is in relation to the rest of the gun.
 - Be careful with using many of these as the distance check happens every `FixedUpdate`.
 
 # IDamageable
@@ -24,11 +25,11 @@ BIMOS contains other (unfinished) scripts from development that may be useful fo
 
 # CollisionSounds
 - Plays a random `AudioClip` from `Collision Clips` if a collision occurs with an `Impulse` greater than `Threshold Impulse`.
-  - The `Volume` of the `AudioSource` is constant as long as the `Threshold Impulse` is met.
-- Used by the `Cartridge`s that are ejected from the `Pistol` asset.
+  - Used by the `Cartridge`s that are ejected from the `Pistol` asset.
+- The `Volume` of the `AudioSource` is constant as long as the `Threshold Impulse` is met.
 
 # Respawner
 - Respawns a Prefab in the scene when `Respawn()` is called.
-  - `Respawn On Awake` spawns the object when the scene loads.
-  - `Prefab` is the prefab to be respawned.
-- Used in the demo to respawn the `LargeSled`s in the `Slides` scene.
+  - Used in the demo to respawn the `LargeSled`s in the `Slides` scene.
+- `Respawn On Awake` spawns the object when the scene loads.
+- `Prefab` is the prefab to be respawned.
