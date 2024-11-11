@@ -1,4 +1,3 @@
-- Now that you have BIMOS installed, it's time to make your first scene!
 # Creating a new BIMOS scene
 1. Select `File` → `New Scene`
 
