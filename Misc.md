@@ -2,14 +2,14 @@
 
 # DistanceTrigger
 
-#Health
+# Health
 
-#IDamageable
+# IDamageable
 
-#IHittable
+# IHittable
 
-#IInteractable
+# IInteractable
 
-#Respawner
+# Respawner
 
-#TouchDetector
+# TouchDetector
