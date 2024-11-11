@@ -1,22 +1,34 @@
-# DamageOnHit
-
-# DistanceTrigger
-- `DistanceTrigger` is used to detect when a transforms enters/exits a particular distance from another transform.
-- It is used in the `Pistol` asset to determine where the slide is in relation to the rest of the gun.
-- Be careful with using many of these as the distance check happens every `FixedUpdate`.
-
-# Health
-
-# IDamageable
-
-# IHittable
-
-# IInteractable
-
-# Respawner
+BIMOS contains other (unfinished) scripts from development that may be useful for level programming.
 
 # TouchDetector
 - `TouchDetector` can be added to a `GameObject` with a `Collider` to detect when other `Collider`s of certain layers enter and exit it.
   - `Events` added to `EnterEvent ()` will trigger when other colliders enter a collision with the collider.
   - `Events` added to `ExitEvent ()` will trigger when other colliders exit a collision with the collider.
   - The `Destroy On Touch` Boolean will destroy the `GameObject` with the script when another `Collider` enters a collision with it.
+
+# DistanceTrigger
+- Used to detect when a transforms enters/exits a particular distance from another transform.
+- It is used in the `Pistol` asset to determine where the slide is in relation to the rest of the gun.
+- Be careful with using many of these as the distance check happens every `FixedUpdate`.
+
+# IDamageable
+- Can be implemented into classes to make them able to be damaged by damaging items (currently only the pistol).
+  - For an example, see `Target.cs` in the sample assets.
+- Call `TakeDamage(damageAmount)` on a class that implements this interface to damage it.
+
+# Health
+- Can be added to a `GameObject` with a `Collider` to store a health value which can be decreased through damage.
+  - The only damaging item so far is the `Pistol`
+- The `Starting Health` is the health that the object will have when the game starts.
+- `Events` added to `DeathEvent ()` will trigger when `Health` is less than or equal to 0.
+
+# CollisionSounds
+- Plays a random `AudioClip` from `Collision Clips` if a collision occurs with an `Impulse` greater than `Threshold Impulse`.
+  - The `Volume` of the `AudioSource` is constant as long as the `Threshold Impulse` is met.
+- Used by the `Cartridge`s that are ejected from the `Pistol` asset.
+
+# Respawner
+- Respawns a Prefab in the scene when `Respawn()` is called.
+  - `Respawn On Awake` spawns the object when the scene loads.
+  - `Prefab` is the prefab to be respawned.
+- Used in the demo to respawn the `LargeSled`s in the `Slides` scene.
