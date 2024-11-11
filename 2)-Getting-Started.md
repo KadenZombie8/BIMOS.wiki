@@ -10,7 +10,7 @@
 
 # Adding BIMOS to an existing scene
 
-- In the `Hierarchy`, select `+` → `BIMOS` → `Player Rig`
+- In the `Hierarchy`, select `+` → `BIMOS` → `Spawn Point`
   - Make sure to remove all cameras from the scene beforehand
 
-![23](https://github.com/user-attachments/assets/af1bb105-bdf0-43ca-b195-458c2a1e45aa)
+![23](https://github.com/user-attachments/assets/749f6559-90ac-4b21-b532-a0b090ce0d3f)
