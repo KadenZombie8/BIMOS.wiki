@@ -10,7 +10,7 @@
 
 # Adding BIMOS to an existing scene
 
-- In the `Hierarchy`, select `+` → `BIMOS` → `Spawn Point`
+- In `Hierarchy`, select `+` → `BIMOS` → `Spawn Point`
   - Make sure to remove all cameras from the scene beforehand
 
 ![23](https://github.com/user-attachments/assets/749f6559-90ac-4b21-b532-a0b090ce0d3f)
