@@ -89,3 +89,6 @@
   - The assets used in the demo will now be available in `Assets/Samples/BIMOS/1.x.x/Demo Assets`
 
 ![20](https://github.com/user-attachments/assets/2779b304-380d-4b29-8481-024a1a87cf09)
+
+Now that BIMOS is installed, learn how to add it to your scenes:
+[Adding BIMOS](https://github.com/KadenZombie8/BIMOS/wiki/2-%E2%80%90-Adding-BIMOS)
