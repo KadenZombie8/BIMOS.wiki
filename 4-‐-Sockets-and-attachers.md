@@ -1,1 +1,5 @@
-This page is under construction! Check again later. :)
+# Sockets
+- Can have `Attacher`s inserted into them
+
+# Attachers
+- Can be inserted into `Socket`s
