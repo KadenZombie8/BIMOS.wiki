@@ -4,10 +4,11 @@
   - This is relative to the play-space centre
 
 # SpawnPointManager
-- Manages which `SpawnPoint` the player spawns in
+- Manages which `Spawn Point` the player spawns in
   - Can be changed by calling `SetSpawnPoint(spawnPoint)`
-- Call `Respawn()` from another script to respawn the player at the current `SpawnPoint`
-- Change `StartGravity` for different acceleration by gravity upon start
-- Spawns `SpecialPrefab` in front of the player upon respawn
-  - `SpecialPrefab` is destroyed on death and re-instantiated on respawn
-  - `Special Offset` determines the local offset from the `SpawnPoint` at which `SpecialPrefab` spawns 
+- Set `Spawn Point` to the starting `Spawn Point`
+- Call `Respawn()` from another script to respawn the player at the current `Spawn Point`
+- Change `Start Gravity` for different acceleration by gravity upon start
+- Spawns `Special Prefab` in front of the player upon respawn
+  - `Special Prefab` is destroyed on death and re-instantiated on respawn
+  - `Special Offset` determines the local offset from the `Spawn Point` at which `Special Prefab` spawns 
