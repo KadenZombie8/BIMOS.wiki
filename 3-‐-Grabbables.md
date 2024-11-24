@@ -23,6 +23,6 @@
 # Creating hand poses
 1. Select `Window/BIMOS/Hand Pose Editor`
 
-![image](https://github.com/user-attachments/assets/d0caf5d3-456c-459f-b8c2-730d92ae82e9)
+![image](https://github.com/user-attachments/assets/6615f5cc-5190-4d57-9dd4-e84aa4db09a6)
 
 # Making interactables
