@@ -1,4 +1,4 @@
-BIMOS contains other (unfinished) assets from development that may be useful for level programming.
+BIMOS contains sample scripts from the demo that may be useful for level programming.
 
 # Prefabs
 ## PedestalButton
