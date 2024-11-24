@@ -21,6 +21,8 @@
 - Line is defined by a `Start` and `End` transform
 
 # Creating hand poses
+1. Select `Window/BIMOS/Hand Pose Editor`
+
 ![image](https://github.com/user-attachments/assets/d0caf5d3-456c-459f-b8c2-730d92ae82e9)
 
 # Making interactables
