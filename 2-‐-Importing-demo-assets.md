@@ -24,6 +24,8 @@ To import them, select `Package Manager` → `In Project` → `BIMOS` → `Sampl
 
 ![image](https://github.com/user-attachments/assets/1d650bdc-f4f9-422c-9ad9-99d1ed706f94)
 
+The assets used in the demo will now be available in `Assets/Samples/BIMOS/1.x.x/Demo Assets`
+
 # Special prefabs
 ## PedestalButton
 - Script to trigger events is [DistanceTrigger](https://github.com/KadenZombie8/BIMOS/wiki/2-‐-Importing-demo-assets#distancetrigger) in `PedestalButton/Button`.
