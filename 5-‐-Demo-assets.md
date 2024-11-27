@@ -1,4 +1,26 @@
-BIMOS contains sample scripts from the demo that may be useful for level programming.
+BIMOS contains sample assets from the demo that may be useful for level creation and programming:
+- Axe
+- BallCrate
+- BlockTower
+- Door
+- Elevator
+- GrappleGun
+- Hammer
+- Hook
+- Ladder
+- LargeSled
+- PedestalButton
+- Pistol
+- Ragdoll
+- Table
+- Target
+- Thruster
+- ThrusterReversed
+- Tower
+
+To import them, select `Package Manager` → `In Project` → `BIMOS` → `Samples` → `Demo Assets` → `Import`
+
+![image](https://github.com/user-attachments/assets/1d650bdc-f4f9-422c-9ad9-99d1ed706f94)
 
 # Prefabs
 ## PedestalButton
