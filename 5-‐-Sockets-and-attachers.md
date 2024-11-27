@@ -1,5 +1,6 @@
 # Sockets
 - Can have one `Attacher` attached to them at a time
+- Must have a `Collider` attached with `Is Trigger` set to true
 - Only allow `Attacher`s with `Tags` that have at least one match in the `Tags` whitelist
 - Plays an animation of the `Attacher` attaching to the `Socket`
   - `Attach Point` is the transform of the `Attacher` when attached to the `Socket`
