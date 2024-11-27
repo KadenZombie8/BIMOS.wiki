@@ -101,3 +101,5 @@
   - Make sure to remove all cameras from the scene beforehand
 
 ![23](https://github.com/user-attachments/assets/749f6559-90ac-4b21-b532-a0b090ce0d3f)
+
+Now that you have BIMOS installed, you may want to [download some assets from the demo](https://github.com/KadenZombie8/BIMOS/wiki/2-%E2%80%90-Importing-demo-assets)!
