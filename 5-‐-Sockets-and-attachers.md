@@ -1,4 +1,7 @@
 # Sockets
+
+![image](https://github.com/user-attachments/assets/2a7c35cc-1ef8-4cec-bcd5-b509515ae5a3)
+
 - Can have one `Attacher` attached to them at a time
 - Must have a `Collider` attached with `Is Trigger` set to true
 - Only allow `Attacher`s with `Tags` that have at least one match in the `Tags` whitelist
@@ -13,5 +16,10 @@
 
 # Attachers
 - Can be attached to `Socket`s
+- Must have a `Collider` attached
 - Only attach to `Socket`s with `Tags` that have at least one match in the `Tags` whitelist
 - Enable/disable grabs when attached using `Enable Grabs` and `Disable Grabs`
+
+You can make a GameObject into an `Attacher` by selecting `Add Component` → `BIMOS` → `Attacher`.
+
+![image](https://github.com/user-attachments/assets/f61ebcfc-a75a-4a25-aefb-57b7357ea925)
