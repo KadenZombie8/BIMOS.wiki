@@ -5,8 +5,14 @@
 
 # Grab types
 
+## Basic grab
+- The hand doesn't move
+- Best used for only prototyping
+- Must be attached to a `GameObject` with a `Collider`
+
 ## Auto grab
 - Places hand onto nearest point of collider surface
+- Must be attached to a `GameObject` with a `Collider`
 
 ## Snap grab
 - Snaps hand to specified pose
