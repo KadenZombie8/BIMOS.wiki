@@ -7,6 +7,8 @@
   - `Insert Time` is the length of the animation in seconds
 - A random `Audio Clip` from `Attach Sounds` is played when an `Attacher` is attached to the `Socket`
 - A random `Audio Clip` from `Detach Sounds` is played when an `Attacher` is detached from the `Socket`
+- Triggers `Attach Event` when an `Attacher` is attached
+- Triggers `Detach Event` when an `Attacher` is detached
 
 # Attachers
 - Can be attached to `Socket`s
