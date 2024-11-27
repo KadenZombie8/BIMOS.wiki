@@ -43,15 +43,33 @@ The `Hand Pose Editor` has buttons to aid in the creation of `Hand Pose`s:
 ![image](https://github.com/user-attachments/assets/d147c074-8206-4b96-8d52-75c2203e0da9)
 
 - Select
+  - If a `Grab` is selected in the `Hierarchy`, spawns a `Dummy Hand` in the position of the `Grab`
+  - Otherwise, spawns the `Dummy Hand` in front of the scene camera
+  - The `Dummy Hand` is destroyed when the `Hand Pose Editor` is closed
+
 File Handling
+
 - New
+  - Resets the `Dummy Hand` and creates a new `Hand Pose` to edit
 - Open
+  - Opens `File Explorer` for selecting a `Hand Pose` from `Assets`
 - Save
+  - If a `Hand Pose` file is currently open, saves the current `Hand Pose` to the file
+  - Otherwise, see `Save as`
 - Save as
+  - Opens `File Explorer` for selecting a location and name to save the current `Hand Pose` to a file
+
 Misc
-- Swap to left hand
+
+- Swap to left/right hand
+  - Swaps the `Dummy Hand` to be the left/right hand
+  - Does NOT change the selected `Grab`'s `Is Left Handed` or `Is Right Handed` values
 - Spawn mirror
+  - Spawns 
+  - The `Mirror` is destroyed when the `Hand Pose Editor` is closed
+
 Sub-poses
+
 - Open
 - Closed
 - Trigger touched
