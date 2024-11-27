@@ -31,4 +31,19 @@
 
 ![image](https://github.com/user-attachments/assets/6615f5cc-5190-4d57-9dd4-e84aa4db09a6)
 
-# Making interactables
+# Interactables
+- Allow the player to trigger events using controller inputs
+  - Trigger
+  - Primary button
+  - Secondary button
+- Events:
+  - TriggerDownEvent
+  - TriggerUpEvent
+  - PrimaryDownEvent
+  - PrimaryUpEvent
+  - SecondaryDownEvent
+  - SecondaryUpEvent
+  - GrabEvent
+  - ReleaseEvent
+  - OnTick
+    - Called every update while the attached `Grab` is held
