@@ -48,10 +48,13 @@
 
 ![11](https://github.com/user-attachments/assets/960f908c-379d-4c98-8d1a-32534ad1c846)
 
-12. Select `Oculus Touch Controller Profile` under `Enabled Interaction Profiles` for PC
-    - There's no need to add other profiles as OpenXR will remap user input to other controllers
+12. Select the following under `Enabled Interaction Profiles` for PC:
+    - `HTC Vive Controller Profile`
+    - `Oculus Touch Controller Profile`
+    - `HP Reverb G2 Controller Profile`
+    - `Valve Index Controller Profile`
 
-![12](https://github.com/user-attachments/assets/447f1639-3e2a-490e-8b4c-93219e981ea4)
+![image](https://github.com/user-attachments/assets/ae186f2d-b10c-41ce-824f-6a588caa85c2)
 
 13. Select `Oculus Touch Controller Profile` under `Enabled Interaction Profiles` for Android
 
