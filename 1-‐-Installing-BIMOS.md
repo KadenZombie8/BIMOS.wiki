@@ -83,13 +83,6 @@
 ![18](https://github.com/user-attachments/assets/3d662537-0452-4edb-9352-c4adc127ccb1)
 ![19](https://github.com/user-attachments/assets/c759858e-2713-4979-9bff-c746f77d6225)
 
-# Importing sample assets
-
-- In `Package Manager`, select `Samples` and `Import` the `Demo Assets` sample
-  - The assets used in the demo will now be available in `Assets/Samples/BIMOS/1.x.x/Demo Assets`
-
-![20](https://github.com/user-attachments/assets/2779b304-380d-4b29-8481-024a1a87cf09)
-
 # Creating a new BIMOS scene
 1. Select `File` → `New Scene`
 
