@@ -22,7 +22,7 @@ BIMOS contains sample assets and the sample scene from the demo that may be usef
 
 To import them, select `Package Manager` → `In Project` → `BIMOS` → `Samples` → `Demo Assets` → `Import`
 
-![image](https://github.com/user-attachments/assets/1d650bdc-f4f9-422c-9ad9-99d1ed706f94)
+![image](https://github.com/user-attachments/assets/686d679c-2b5c-45fa-a6b4-781072597895)
 
 The assets used in the demo will now be available in `Assets/Samples/BIMOS/1.x.x/Demo Assets`
 
