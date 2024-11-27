@@ -7,6 +7,7 @@ BIMOS contains sample assets and the sample scene from the demo that may be usef
 - GrappleGun
 - Hammer
 - Hook
+- Key
 - Ladder
 - LargeSled
 - PedestalButton
