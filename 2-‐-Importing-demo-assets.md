@@ -26,7 +26,7 @@ To import them, select `Package Manager` → `In Project` → `BIMOS` → `Sampl
 
 # Special prefabs
 ## PedestalButton
-- Script to trigger events is [DistanceTrigger](https://github.com/KadenZombie8/BIMOS/wiki/Miscellaneous-Assets#distancetrigger) in `PedestalButton/Button`.
+- Script to trigger events is [DistanceTrigger](https://github.com/KadenZombie8/BIMOS/wiki/2-‐-Importing-demo-assets#distancetrigger) in `PedestalButton/Button`.
 - `Event`s under `OnActivate ()` will be fired when `Button` is first pressed.
 - `Event`s under `OnDeactivate ()` will be fired when `Button` is first released.
 
