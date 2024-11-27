@@ -18,11 +18,13 @@ BIMOS contains sample assets from the demo that may be useful for level creation
 - ThrusterReversed
 - Tower
 
+# Importing demo assets
+
 To import them, select `Package Manager` → `In Project` → `BIMOS` → `Samples` → `Demo Assets` → `Import`
 
 ![image](https://github.com/user-attachments/assets/1d650bdc-f4f9-422c-9ad9-99d1ed706f94)
 
-# Prefabs
+# Special prefabs
 ## PedestalButton
 - Script to trigger events is [DistanceTrigger](https://github.com/KadenZombie8/BIMOS/wiki/Miscellaneous-Assets#distancetrigger) in `PedestalButton/Button`.
 - `Event`s under `OnActivate ()` will be fired when `Button` is first pressed.
