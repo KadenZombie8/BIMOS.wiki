@@ -100,3 +100,14 @@ The following sub-pose buttons only affect the fingers underneath them. Any chan
   - Thumb
 - Secondary button
   - Thumb
+
+The `Hand Pose Editor` has no support for copying sub-poses to other sub-poses, so you'll have to copy and paste the data manually:
+
+1. Find your `Hand Pose` in the `Project` window
+
+![image](https://github.com/user-attachments/assets/7dd7a762-2632-4adb-8a41-640418a8f6c1)
+
+2. In the `Inspector`, right-click the sub-pose you wish to copy and select `Copy`
+3. Right-click the sub-pose you wish to paste into and select `Paste`
+
+![image](https://github.com/user-attachments/assets/b8a05805-c56d-45d8-b1bb-4b647be7f437) ![image](https://github.com/user-attachments/assets/bd009295-aa26-4a22-a752-6d101ddc07b4)
