@@ -1,4 +1,4 @@
-BIMOS contains sample assets from the demo that may be useful for level creation and programming:
+BIMOS contains sample assets and the sample scene from the demo that may be useful for level creation and programming:
 - Axe
 - BallCrate
 - BlockTower
