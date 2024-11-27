@@ -47,7 +47,7 @@ The `Hand Pose Editor` has buttons to aid in the creation of `Hand Pose`s:
   - Otherwise, spawns the `Dummy Hand` in front of the scene camera
   - The `Dummy Hand` is destroyed when the `Hand Pose Editor` is closed
 
-File Handling
+## File Handling
 
 - New
   - Resets the `Dummy Hand` and creates a new `Hand Pose` to edit
@@ -59,23 +59,44 @@ File Handling
 - Save as
   - Opens `File Explorer` for selecting a location and name to save the current `Hand Pose` to a file
 
-Misc
+## Misc
 
 - Swap to left/right hand
   - Swaps the `Dummy Hand` to be the left/right hand
   - Does NOT change the selected `Grab`'s `Is Left Handed` or `Is Right Handed` values
-- Spawn mirror
-  - Spawns 
+- Spawn mirror/Mirror grabs
+  - Spawns a `Mirror` object that goes through the centre of the selected `Grab`'s parent
+  - You can rotate and move the `Mirror` to change the mirror plane that will be applied to the `Grab`s
+  - Only `Grab`s selected in the `Hierarchy` will be mirrored when `Mirror grabs` is selected
+    - If these grabs have "Left" or "Right" in their names, they will be swapped to the opposite direction
   - The `Mirror` is destroyed when the `Hand Pose Editor` is closed
 
-Sub-poses
+## Sub-poses
+
+The following sub-pose buttons only affect the fingers underneath them. Any changes to other fingers will not be written to the `Hand Pose`.
 
 - Open
+  - Thumb
+  - Index
+  - Middle
+  - Ring
+  - Little
 - Closed
+  - Index
+  - Middle
+  - Ring
+  - Little
 - Trigger touched
+  - Index
 - Thumbrest touched
+  - Thumb
 - Thumbstick touched
+  - Thumb
 - Primary touched
+  - Thumb
 - Primary button
+  - Thumb
 - Secondary touched
+  - Thumb
 - Secondary button
+  - Thumb
