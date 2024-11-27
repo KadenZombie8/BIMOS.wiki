@@ -77,7 +77,7 @@
 
 ![17](https://github.com/user-attachments/assets/7ce1e313-d0a8-46ab-8a5b-30762c5e7611)
 
-18. Enable the `Decal` render feature in both `PC_Renderer` and `Mobile_Renderer`
+18. Enable the `Decal` render feature in both `PC_Renderer` and `Mobile_Renderer` by selecting `Add Render Feature`
     - You may want to remove the `Screen Space Ambient Occlusion` render feature from `PC_Renderer` for better performance
 
 ![18](https://github.com/user-attachments/assets/3d662537-0452-4edb-9352-c4adc127ccb1)
