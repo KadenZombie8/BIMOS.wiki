@@ -33,6 +33,11 @@ The assets used in the demo will now be available in `Assets/Samples/BIMOS/1.x.x
 - `Event`s under `OnDeactivate ()` will be fired when `Button` is first released.
 
 # Scripts
+The sample assets contain scripts that could be helpful for level design.
+You can find these scripts under `Add Component` → `BIMOS`:
+
+![image](https://github.com/user-attachments/assets/fe25d193-02b4-4319-925b-1d09dc8bb941)
+
 ## TouchDetector
 - Can be added to a `GameObject` with a `Collider` to detect when other `Collider`s of certain layers enter and exit it.
   - `Event`s added to `EnterEvent ()` will trigger when other colliders enter a collision with the collider.
