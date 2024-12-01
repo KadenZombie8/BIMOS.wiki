@@ -3,9 +3,13 @@
 - Set what hand(s) can grab using `Is Left Handed` and `Is Right Handed`
 - Enable/disable other grabs when grabbed using `Enable Grabs` and `Disable Grabs`
 
-You can make a `GameObject` into a grabbable by selecting `Add Component` → `BIMOS` → `Grabs` and selecting a grab type.
+You can make a `GameObject` with a `Collider` into a `Basic Grab` or `Auto Grab` by selecting `Add Component` → `BIMOS` → `Grabs` and selecting a grab type.
 
 ![image](https://github.com/user-attachments/assets/571aad7a-6f11-4bf4-91af-760f46a1e28b)
+
+You can create a `Snap Grab`, `Offhand Grab` or `Line Grab` in the `Hierarchy` by selecting `Create` → `BIMOS` → `Grabs` and selecting a grab type.
+
+![image](https://github.com/user-attachments/assets/49605e18-908c-48b4-8280-68cb8320d261)
 
 # Grab types
 
