@@ -57,6 +57,13 @@ You can find these scripts under `Add Component` → `BIMOS`:
 - Be careful with using many of these as the distance check happens every `FixedUpdate`.
 - Used in the `Pistol` asset to determine where the slide is in relation to the rest of the gun.
 
+## SceneManager
+- Public procedures to change scene
+  - Can be referenced by events
+- `Quit()` quits the application
+- `LoadScene(sceneIndex)` loads the scene at build index `sceneIndex`
+- `LoadMainMenu()` loads the scene with the name `MainMenu`
+
 ## IDamageable
 - Can be implemented into classes to make them able to be damaged by damaging items (currently only the pistol).
 - Call `TakeDamage(damageAmount)` on a class that implements this interface to damage it.
