@@ -43,7 +43,7 @@ The `Hand Pose Editor` has buttons to aid in the creation of `Hand Pose`s:
 ![image](https://github.com/user-attachments/assets/d147c074-8206-4b96-8d52-75c2203e0da9)
 
 - Select
-  - If a `Snap Grab`, `Offhand Grab` or `Line Grab` is selected in the `Hierarchy`, spawns a `Dummy Hand` in the position of the `Grab`
+  - If a `Snap Grab`, `Offhand Grab` or `Line Grab` is selected in the `Hierarchy`, spawns a `Dummy Hand` at the transform of the `Grab`
   - Otherwise, spawns the `Dummy Hand` in front of the scene camera
   - The `Dummy Hand` is destroyed when the `Hand Pose Editor` is closed
 
