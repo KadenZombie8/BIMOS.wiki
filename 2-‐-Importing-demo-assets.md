@@ -33,6 +33,10 @@ The `Sample` `Scene`'s triggers only work if `User Layer 6` is `BIMOSRig`:
 
 ![image](https://github.com/user-attachments/assets/d9cffaf4-93f8-465f-9d9e-6b741fb35691)
 
+The `Sample` `Scene`'s lighting uses `Adaptive Probe Volumes`. Make sure you have them enabled in the `URP Asset` settings:
+
+![image](https://github.com/user-attachments/assets/da6868cc-0130-4ce8-bff4-794db9806473)
+
 # Special prefabs
 ## PedestalButton
 - Script to trigger events is [DistanceTrigger](https://github.com/KadenZombie8/BIMOS/wiki/2-‐-Importing-demo-assets#distancetrigger) in `PedestalButton/Button`.
