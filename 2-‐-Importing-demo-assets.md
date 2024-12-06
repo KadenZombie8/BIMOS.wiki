@@ -21,7 +21,21 @@ BIMOS contains sample assets and the sample scene from the demo that may be usef
 
 # Importing demo assets
 
-To import them, select `Package Manager` → `In Project` → `BIMOS` → `Samples` → `Demo Assets` → `Import`
+## By release package
+
+1. Select the latest `Release` under `Releases` on the [GitHub repository](https://github.com/KadenZombie8/BIMOS).
+
+![image](https://github.com/user-attachments/assets/a80988e7-0e1f-47fb-81ce-552c145ebb05)
+
+2. Select and download `Demo.unitypackage`
+
+![image](https://github.com/user-attachments/assets/40c172f8-295f-45b4-9888-3b39b84b0a33)
+
+3. Drag `Demo.unitypackage` into the `Project` window
+
+The assets used in the demo will now be available in `Assets/Samples/BIMOS/1.x.x/Demo Assets`
+
+## By Git URL
 
 ![image](https://github.com/user-attachments/assets/686d679c-2b5c-45fa-a6b4-781072597895)
 
