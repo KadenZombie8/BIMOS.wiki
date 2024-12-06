@@ -17,19 +17,6 @@ Create a new `Universal 3D` project
 
 3. Drag `BIMOS.unitypackage` into the `Project` window
 
-## By Git URL (not recommended)
-1. Select `Window` → `Package Manager`
-
-![2](https://github.com/user-attachments/assets/d1e0acfb-b853-42f8-bceb-5373d9c484bc)
-
-2. Select `Install package from git URL...`
-
-![3](https://github.com/user-attachments/assets/15287444-5fce-46ef-8b70-03b43585e5c5)
-
-3. Copy and paste in `https://github.com/KadenZombie8/BIMOS.git`
-
-![4](https://github.com/user-attachments/assets/58eeec6d-0c82-455f-b08f-fccb47c808d0)
-
 # Configuring OpenXR
 
 1. Select `Edit` → `Project Settings...`
