@@ -9,11 +9,11 @@ Create a new `Universal 3D` project
 ## By release package
 1. Select the latest `Release` under `Releases` on the [GitHub repository](https://github.com/KadenZombie8/BIMOS).
 
-![image](https://github.com/user-attachments/assets/a80988e7-0e1f-47fb-81ce-552c145ebb05)
+![image](https://github.com/user-attachments/assets/848d6246-5561-49f1-b476-fed5d64aff9e)
 
 2. Select and download `BIMOS.unitypackage`
 
-![image](https://github.com/user-attachments/assets/01532d6d-4779-4e87-8c3a-cf9b928d410c)
+![image](https://github.com/user-attachments/assets/acc6a736-0e83-4666-b7ac-b43720f7afee)
 
 3. Drag `BIMOS.unitypackage` into the `Project` window
 
