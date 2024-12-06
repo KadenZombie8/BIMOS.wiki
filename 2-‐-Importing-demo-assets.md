@@ -25,11 +25,11 @@ BIMOS contains sample assets and the sample scene from the demo that may be usef
 
 1. Select the latest `Release` under `Releases` on the [GitHub repository](https://github.com/KadenZombie8/BIMOS).
 
-![image](https://github.com/user-attachments/assets/a80988e7-0e1f-47fb-81ce-552c145ebb05)
+![image](https://github.com/user-attachments/assets/848d6246-5561-49f1-b476-fed5d64aff9e)
 
-2. Select and download `Demo.unitypackage`
+2. Select and download `DemoAssets.unitypackage`
 
-![image](https://github.com/user-attachments/assets/40c172f8-295f-45b4-9888-3b39b84b0a33)
+![image](https://github.com/user-attachments/assets/4aec7b32-994d-4651-b445-aba488eb9993)
 
 3. Drag `Demo.unitypackage` into the `Project` window
 
