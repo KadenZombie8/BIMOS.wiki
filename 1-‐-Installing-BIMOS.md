@@ -6,7 +6,6 @@ Create a new `Universal 3D` project
 ![1](https://github.com/user-attachments/assets/0dea7c1d-a81b-4803-bcab-912b637e89f5)
 
 # Adding the package
-## By release package
 1. Select the latest `Release` under `Releases` on the [GitHub repository](https://github.com/KadenZombie8/BIMOS).
 
 ![image](https://github.com/user-attachments/assets/848d6246-5561-49f1-b476-fed5d64aff9e)
