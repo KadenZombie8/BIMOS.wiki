@@ -1,3 +1,7 @@
+**>> YOU MUST USE UNITY 6 FOR BIMOS <<**
+
+***
+
 # Creating a new project
 
 Create a new `Universal 3D` project
